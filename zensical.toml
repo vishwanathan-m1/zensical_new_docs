@@ -26,7 +26,10 @@ extra_css = [
 
 extra_javascript = [
   "assets/javascripts/MiniChatJavaScript.js",
+  "assets/javascripts/current.js",
 ]
+
+
 
 
 # exclude_docs: html page created only for serve but not for build. 
