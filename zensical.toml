@@ -48,6 +48,10 @@ Module-1/not_in_nav1.md
   #"watch_yes"
 #]
 
+
+[project.plugins.git-revision-date-localized]
+
+
 #[project.markdown_extensions.pymdownx.snippets]
 #base_path = ["."]
 
