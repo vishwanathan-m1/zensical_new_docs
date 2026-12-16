@@ -53,7 +53,8 @@ Module-1/not_in_nav1.md
 
 
 [project.plugins.git-revision-date-localized]
-
+[project.plugins.search]
+enabled = true
 
 #[project.markdown_extensions.pymdownx.snippets]
 #base_path = ["."]
@@ -79,6 +80,7 @@ features = [
   "announce.dismiss",
   "navigation.footer",
   "navigation.top",
+  "search.highlight",
   "content.action.edit", # Edit this page
   "content.action.view" # View source of this page
 ]
