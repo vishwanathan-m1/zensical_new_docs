@@ -7,6 +7,65 @@ repo_url = "https://github.com/vishwanathan-m1/zensical_new_docs"
 repo_name = "zensical_new_docs"
 edit_uri = "edit/main/source/"
 
+
+nav = [
+  { "Home" = "index.md" },
+  { "Markdown in 5min" = "markdown.md" },
+  { "Module 1" = [
+      { "File 1" = "Module-1/file1.md" },
+      { "File 2" = "Module-1/file2.md" },
+  ] },
+  { "Module 2" = [
+      { "Module 2" = "Module-2/index.md" },
+      { "Module 2.1" = "Module-2/Module-2.1/index.md" },
+  ] },
+  { "What's New" = [
+      { "what's new" = "whats_new/whatsnew/index.md" },
+      { "What's new in 3.2.8" = [
+        {"What's new in 3.2.8" = "whats_new/whats_new_3.2.8/index.md" },
+        {"General Enhancements" = "whats_new/gen_enhancement3.2.8.md" }, 
+        {"Calendar Enhancements" = "whats_new/calendar_enhancement3.2.8.md" },        
+        {"Contact Enhancements" = "whats_new/contact_enhancements3.2.8.md" },        
+        {"Mail Enhancements" = "whats_new/mail_enhancements3.2.8.md" },
+      ]}, 
+      { "What's new in 3.2.7" = [
+        {"What's new in 3.2.7" = "whats_new/whats_new_3.2.7/index.md" },
+        {"General Enhancements" = "whats_new/gen_enhancement327.md" },  
+        {"Mail Enhancements" = "whats_new/mail_enhancements3.2.7.md" },
+      ]},     
+      { "What's new in 3.2.4" = [
+        {"What's new in 3.2.4" = "whats_new/whats_new_3.2.4/index.md" },
+        {"General Enhancements" = "whats_new/general_enhancements324.md" },     
+        {"Contact Enhancements" = "whats_new/contact_enhancements326.md" },        
+      ]},      
+      { "What's new in 3.2.3" = [
+        {"What's new in 3.2.3" = "whats_new/whats_new_3.2.3/index.md" },
+        {"General Enhancements" = "whats_new/general_enhancements3.2.3.md" }, 
+        {"Calendar Enhancements" = "whats_new/calendar_enhancement3.2.3.md" },           
+        {"Mail Enhancements" = "whats_new/mail_enhancements3.2.3.md" },
+      ]},    
+      { "What's new in 3.2.2" = [
+        {"What's new in 3.2.2" = "whats_new/whatsnew_3.2.2/index.md" },
+        {"General Enhancements" = "whats_new/wn_generalenhancements322.md" },      
+        {"Contact Enhancements" = "whats_new/wn_contactsenhancements322.md" },        
+        {"Mail Enhancements" = "whats_new/wn_mailenhancements322.md" },
+      ]},     
+      { "What's new in 3.2.1" = [
+        {"What's new in 3.2.1" = "whats_new/whatsnew_3.2.1/index.md" },
+        {"General Enhancements" = "whats_new/wn_generalenhancements321.md" },    
+        {"Contact Enhancements" = "whats_new/wn_contactsenhancements.md" },        
+        {"Mail Enhancements" = "whats_new/wn_mailenhancements.md" },
+      ]},     
+      { "What's new in 3.2.0" = [
+        {"What's new in 3.2.0" = "whats_new/whatsnew_3.2.0/index.md" },
+        {"General Enhancements" = "whats_new/wn_generalenhancements321.md" },    
+        {"Contact Enhancements" = "whats_new/wn_contactsenhancements.md" },        
+        {"Mail Enhancements" = "whats_new/wn_mailenhancements.md" },
+      ]},   
+  ] },
+]
+
+
 copyright = """
 Copyright &copy; 2020-2026, HCLSoftware &nbsp;|&nbsp;
 <a href="https://www.hcltechsw.com/legal/disclaimer" target="_blank" rel="noopener">Disclaimer</a> &nbsp;|&nbsp;
@@ -59,6 +118,7 @@ enabled = true
 #[project.markdown_extensions.pymdownx.snippets]
 #base_path = ["."]
 
+
 # Palette toggle for light mode
 [[project.theme.palette]] 
 scheme = "default"
@@ -80,6 +140,8 @@ features = [
   "announce.dismiss",
   "navigation.footer",
   "navigation.top",
+  "navigation.indexes",  
+  "navigation.prune",
   "search.highlight",
   "content.action.edit", # Edit this page
   "content.action.view" # View source of this page
@@ -92,11 +154,46 @@ repo = "fontawesome/brands/git-alt"
 #previous = "fontawesome/solid/angle-left"
 #next = "fontawesome/solid/angle-right"
 
+# Zensical default extensions:
+[project.markdown_extensions.abbr]
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.pymdownx.betterem]
+smart_enable = "all"
+[project.markdown_extensions.pymdownx.caret]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_generator = "zensical.extensions.emoji.to_svg"
+emoji_index = "zensical.extensions.emoji.twemoji"
+[project.markdown_extensions.pymdownx.highlight]
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.smartsymbols]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
+[project.markdown_extensions.pymdownx.tilde]
+
+# Macros extension:
+[project.markdown_extensions.zensical.extensions.macros]
 
 
 [project.extra]
 homepage = "https://zensical.org/"
 #generator = false
+isDominoWorkspace = false
+isZensical = true
+fullZensicalProductName = "HCL Zensical"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"

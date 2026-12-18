@@ -1,6 +1,6 @@
 /// Mini Chat JavaScript
 // API URL for backend communication
-const API_URL = 'https://ds-docquest.hcl-software.com/verse';
+const API_URL = 'https://ds-docquest.hcl-software.com/Zensical';
 
 
 // Generate a random session ID for the chat

@@ -1,7 +1,7 @@
-site_name: HCL Verse Help Center
-site_url: https://help.hcl-software.com/verse_onprem/3.2/index.html
+site_name: HCL Zensical Help Center
+site_url: https://help.hcl-software.com/Zensical_onprem/3.2/index.html
 # site_description: >
-#   HCL Verse documentation for users and admins.
+#   HCL Zensical documentation for users and admins.
 use_directory_urls: false
 docs_dir: source
 # site_dir: docs
@@ -83,17 +83,17 @@ extra:
 #    provider: custom
 #    property: G-7LF0XY95M1
 # Product name variables and values
-  fullVerseProductName: HCL Verse
-  shortVerseProductName: Verse
+  fullZensicalProductName: HCL Zensical
+  shortZensicalProductName: Zensical
   currentVersion: 3.2.7
   oldDocsVersionStr: 3.1
-  oldDocsUrl: https://help.hcl-software.com/verse_onprem/welcome/index.html
+  oldDocsUrl: https://help.hcl-software.com/Zensical_onprem/welcome/index.html
 # Longer product-specific text
   isDominoWorkspace: false
-  isVerse: true
+  isZensical: true
 
-#  isVerse: true
-# isDWVerse: true
+#  isZensical: true
+# isDWZensical: true
 #  consent:
 #    title: Cookie consent
 #    description: >- 
@@ -107,8 +107,8 @@ extra:
   
 
 # Repository
-repo_url: https://git.cwp.pnp-hcl.com/vishwanathan-m/verse-zen/
-repo_name: vishwanathan-m/verse-zen/
+repo_url: https://git.cwp.pnp-hcl.com/vishwanathan-m/Zensical-zen/
+repo_name: vishwanathan-m/Zensical-zen/
 edit_uri: edit/rel/3.2/source
 
 # # Customization
